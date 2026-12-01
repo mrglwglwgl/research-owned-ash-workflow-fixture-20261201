@@ -1,0 +1,24 @@
+{
+  "name": "first-agent",
+  "version": "1.0.0",
+  "description": "Getting started with Strands Agents in TypeScript - First Agent Tutorial",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/firstAgent.js",
+    "dev": "tsx src/firstAgent.ts",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@strands-agents/sdk": "^1.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.0.0"
+  }
+}
